@@ -28,3 +28,9 @@ Relay Server: rustdesk.manndigital.nl:21117
 7. For unattended access, go to **Settings** → **Security** and set a permanent password.
 
 You can then connect to the Windows PC using its RustDesk ID and password.
+
+## Obsidian BenAI Relay plugin
+
+This repo also includes a generic BenAI Relay plugin bundle for manual install into any Obsidian vault.
+
+See: [`docs/obsidian-benai-relay-plugin.md`](docs/obsidian-benai-relay-plugin.md)
